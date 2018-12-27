@@ -15,8 +15,11 @@
  - 링크
 
 # markdown 이미지
-
+![googlelogo_color_92x30dp](https://www.google.com/images/branding/googlelogo/2x/googlelogo_color_92x30dp.png)
 
 # markdown 링크
 
  - 참고문헌 : [예제로 배우는 마크다운](https://github.com/kovidev/weps/wiki/%EC%98%88%EC%A0%9C%EB%A1%9C-%EB%B0%B0%EC%9A%B0%EB%8A%94-%EB%A7%88%ED%81%AC%EB%8B%A4%EC%9A%B4)
+
+# markdown 이미지 + 링크
+[![googlelogo_color_92x30dp](https://www.google.com/images/branding/googlelogo/2x/googlelogo_color_92x30dp.png)](https://www.google.com/)
